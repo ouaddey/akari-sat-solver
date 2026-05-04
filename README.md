@@ -128,3 +128,4 @@ Symboles utilises :
 ## Note d'honnetete
 
 Une partie du fichier `src/lightup_gui.py` a ete creee avec l'aide de Claude IA pour la mise en place de l'interface Tkinter. Le solveur et l'encodage SAT sont documentes separement dans les fichiers source du projet.
+# akari-sat-solver
