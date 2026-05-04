@@ -1,0 +1,55 @@
+Auteures et auteurs :
+- Sarra Ouaddey
+- Andrianina Rasoloarison
+- Valentin Sauzede
+- Princia Juanita Tokan
+
+Note :
+Une partie du code de `lightup_gui.py` a ete creee avec l'aide de Claude IA,
+en particulier la mise en place de l'interface Tkinter (canvas, boutons,
+scrollbars, gestion des clics et affichage graphique de la solution), car il
+s'agissait d'une premiere utilisation de Tkinter.
+
+INSTALLATION ET EXECUTION
+
+1. Pre-requis
+- Systeme teste : macOS, Windows, Linux
+- Interpreteur : Python 3.10 ou plus recent
+- Bibliotheques Python utilisees :
+  tkinter : interface graphique, bibliotheque standard Python
+  random, math, time, threading, os, sys, itertools : bibliotheques standard Python
+- Aucune dependance externe n'est necessaire.
+- Le solveur SAT WalkSAT utilise dans le projet est implemente dans le fichier `sat_solveur.py`.
+2. Contenu utile
+- `lightup_gui.py` : interface graphique principale
+- `projet_light_up.py` : lecture des grilles et generation des clauses SAT
+- `sat_solveur.py` : solveur WalkSAT
+- `src/cli.py` : version en ligne de commande
+- `examples/grilles/` : fichiers d'exemple
+3. Execution depuis le code source
+Depuis un terminal place dans le dossier du projet :
+
+Version graphique :
+```bash
+python3 lightup_gui.py
+```
+Sous Windows, utiliser si besoin :
+```bash
+python lightup_gui.py
+```
+Une fenetre s'ouvre. Il faut ensuite cliquer sur "Ouvrir une grille" et choisir un fichier `.txt` dans le dossier `examples/grilles/`.
+
+Version console :
+```bash
+python3 src/cli.py
+```
+Sous Windows, utiliser si besoin :
+```bash
+python src/cli.py
+```
+Le programme demande ensuite un nom de fichier. Exemple :
+
+```text
+Entrez le nom du fichier grille : examples/grilles/01_tres_facile_5x5.txt
+```
+Le programme genere le fichier `lightup.cnf`, lance le solveur, puis affiche une solution si elle existe.

@@ -1,0 +1,35 @@
+# Systeme
+.DS_Store
+Thumbs.db
+
+# Configuration locale
+.claude/
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Sorties generees par le projet
+lightup.cnf
+examples/grilles/_gen_courant.txt
+
+# Artefacts C eventuels
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+*.app
+build/
+dist/

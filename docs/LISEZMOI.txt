@@ -1,0 +1,107 @@
+Auteures et auteurs :
+- Sarra Ouaddey
+- Andrianina Rasoloarison
+- Valentin Sauzede
+- Princia Juanita Tokan
+
+Note :
+Une partie du code de `lightup_gui.py` a ete creee avec l'aide de Claude IA.
+Cette aide a surtout concerne l'interface Tkinter : canvas, boutons,
+scrollbars, gestion des clics et affichage graphique de la solution, car il
+s'agissait d'une premiere utilisation de Tkinter.
+
+MODE D'EMPLOI
+
+Ce programme resout et permet de jouer au puzzle Light Up (Akari).
+
+Format d'une grille
+
+Chaque grille est un fichier texte.
+Chaque case est separee par un espace.
+
+Symboles utilises :
+
+- `.` : case blanche
+- `#` : case noire
+- `0`, `1`, `2`, `3`, `4` : case noire numerotee
+
+Exemple de debut de fichier :
+
+```text
+2 . 3 . 2
+. 4 . 4 .
+3 . 4 . 3
+```
+
+1. Utilisation avec l'interface graphique
+
+Commande de lancement :
+
+```bash
+python3 lightup_gui.py
+```
+Sous Windows, utiliser si besoin :
+```bash
+python lightup_gui.py
+```
+
+Procedure :
+
+1. Lancer le programme.
+2. Cliquer sur "Ouvrir une grille".
+3. Choisir un fichier dans le dossier `examples/grilles/`.
+4. Jouer manuellement en cliquant sur les cases blanches pour placer ou retirer une ampoule.
+5. Utiliser le bouton de resolution pour afficher une solution calculee par le solveur.
+
+Exemple :
+
+1. Ouvrir `examples/grilles/01_tres_facile_5x5.txt`.
+2. Verifier que la grille s'affiche dans la fenetre.
+3. Cliquer sur les cases blanches pour tester un placement manuel.
+4. Lancer la resolution automatique pour comparer avec la solution trouvee.
+
+2. Utilisation en ligne de commande
+
+Commande de lancement :
+
+```bash
+python3 src/cli.py
+```
+Sous Windows, utiliser si besoin :
+```bash
+python src/cli.py
+```
+
+Le programme demande ensuite le chemin d'une grille.
+
+Exemple complet :
+
+```text
+Entrez le nom du fichier grille : examples/grilles/03_moyen_7x7.txt
+Fichier lightup.cnf cree !
+=== SOLUTION ===
+...
+```
+
+3. Fichiers d'exemple fournis
+
+Le dossier `examples/grilles/` contient plusieurs instances de difficultes differentes :
+
+- `01_tres_facile_5x5.txt`
+- `02_facile_6x6.txt`
+- `03_moyen_7x7.txt`
+- `04_difficile_8x8.txt`
+- `05_expert_10x10.txt`
+
+4. Resultat attendu
+
+Dans la version console :
+
+- creation du fichier `lightup.cnf`
+- affichage d'une solution quand la grille est satisfaisable
+
+Dans la version graphique :
+
+- affichage de la grille
+- verification visuelle des placements
+- resolution automatique possible
